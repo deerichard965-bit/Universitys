@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apply Now | Bright Future University</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero small-hero">
+    <div class="overlay">
+      <h1>Application Form</h1>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="faculties.html">Faculties</a>
+    <a href="admission.html">Admission</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="form-page">
+    <section class="form-container">
+      <h2>Apply to Bright Future University</h2>
+      <form action="#" method="post">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="course">Choose Faculty:</label>
+        <select id="course" name="course" required>
+          <option value="">--Select Faculty--</option>
+          <option value="science">Science</option>
+          <option value="engineering">Engineering</option>
+          <option value="arts">Arts</option>
+          <option value="medicine">Medicine</option>
+        </select>
+
+        <label for="message">Why do you want to join?</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit" class="btn">Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Bright Future University</p>
+  </footer>
+</body>
+</html>
